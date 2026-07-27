@@ -1,0 +1,14 @@
+button {
+  width: 100px;
+  height: 45px;
+  background: rgb(145, 105, 255);
+  border: 3px dashed lavender;
+  border-radius: 30px;
+  text-align: center;
+  color: white;
+}
+button:hover {
+}
+button:active {
+  background: rgb(203, 105, 255);
+}
